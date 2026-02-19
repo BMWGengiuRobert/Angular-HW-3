@@ -1,0 +1,39 @@
+<h1>Titanic Statistics</h1>
+<div class="stats-container">
+    <div class="stats-group">
+        <span class="stats-group__bar">|</span>
+        <span class="stats-group__title">General Overview</span>
+        <div class="stats-group__content">
+            <app-custom-statistics [title]="'Total Passengers'" [value]="statictis.totalPassengers"></app-custom-statistics>
+            <app-custom-statistics [title]="'Total Survivors'" [value]="statictis.totalSurvivors"></app-custom-statistics>
+            <app-custom-statistics [title]="'Total Deaths'" [value]="statictis.totalDeaths"></app-custom-statistics>
+            <app-custom-statistics [title]="'Survival Rate'" [value]="statictis.survivalRate | percent"></app-custom-statistics>
+        </div>
+    </div>
+
+    <div class="stats-group">
+        <span class="stats-group__bar">|</span>
+        <span class="stats-group__title">Gender Statistics</span>
+        <div class="stats-group__content">
+            <app-custom-statistics [title]="'Male Passengers'" [value]="statictis.malePassengers"></app-custom-statistics>
+            <app-custom-statistics [title]="'Female Passengers'" [value]="statictis.femalePassengers"></app-custom-statistics>
+            <app-custom-statistics [title]="'Male Survivors'" [value]="statictis.maleSurvivors"></app-custom-statistics>
+            <app-custom-statistics [title]="'Female Survivors'" [value]="statictis.femaleSurvivors"></app-custom-statistics>
+            <app-custom-statistics [title]="'Male Survival Rate'" [value]="statictis.maleSurvivalRate | percent"></app-custom-statistics>
+            <app-custom-statistics [title]="'Female Survival Rate'" [value]="statictis.femaleSurvivalRate | percent"></app-custom-statistics>
+        </div>
+    </div>
+
+    <div class="stats-group">
+        <span class="stats-group__bar">|</span>
+        <span class="stats-group__title">Class Statistics</span>
+        <div class="stats-group__content">
+            <app-custom-statistics [title]="'1st Class Passengers'" [value]="statictis.firstClassPassengers"></app-custom-statistics>
+            <app-custom-statistics [title]="'2nd Class Passengers'" [value]="statictis.secondClassPassengers"></app-custom-statistics>
+            <app-custom-statistics [title]="'3rd Class Passengers'" [value]="statictis.thirdClassPassengers"></app-custom-statistics>
+            <app-custom-statistics [title]="'1st Class Survivors'" [value]="statictis.firstClassSurvivors"></app-custom-statistics>
+            <app-custom-statistics [title]="'2nd Class Survivors'" [value]="statictis.secondClassSurvivors"></app-custom-statistics>
+            <app-custom-statistics [title]="'3rd Class Survivors'" [value]="statictis.thirdClassSurvivors"></app-custom-statistics>
+        </div>
+    </div>
+</div>

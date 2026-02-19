@@ -11,6 +11,9 @@ import { SurvivorPipe } from './feature/passengers/pipes/survivor.pipe';
 import { CityPipe } from './feature/passengers/pipes/city.pipe';
 import { PassengerNamePipe } from './feature/passengers/pipes/passengerName.pipe';
 import { PassengerDetailsComponent } from './feature/passengers/components/passenger-details/passenger-details.component';
+import { SidebarComponent } from './feature/passengers/components/sidebar/sidebar.component';
+import { StatisticsOverviewComponent } from './feature/passengers/components/statistics-overview/statistics-overview.component';
+import { CustomStatisticsComponent } from './feature/passengers/components/custom-statistics/custom-statistics.component';
 
 const routes: Routes = [];
 
@@ -23,7 +26,10 @@ const routes: Routes = [];
     SurvivorPipe,
     CityPipe,
     PassengerNamePipe,
-    PassengerDetailsComponent
+    PassengerDetailsComponent,
+    SidebarComponent,
+    StatisticsOverviewComponent,
+    CustomStatisticsComponent
   ],
   imports: [
     BrowserModule,

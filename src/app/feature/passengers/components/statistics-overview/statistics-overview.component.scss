@@ -1,0 +1,49 @@
+:host {
+  display: block;
+  width: 100%;
+  margin-top: 90px;
+}
+
+h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.stats-container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
+}
+
+.stats-group {
+  &__bar {
+    font-size: 1.2rem;
+    font-weight: 900;
+    margin-right: 8px;
+    color: #2c3e50;
+    display: inline-block;
+  }
+
+  &__title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #6c757d;
+    text-transform: none;
+    letter-spacing: 0.5px;
+  }
+
+  &__content {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+    grid-auto-flow: row;
+  }
+}
+
+app-custom-statistics {
+  display: block;
+}

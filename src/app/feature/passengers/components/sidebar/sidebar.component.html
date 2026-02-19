@@ -1,0 +1,5 @@
+<nav class="sidebar">
+    <div *ngFor="let item of navItems" [routerLink]="item.route" routerLinkActive="active-link" [routerLinkActiveOptions]="{ exact: true }" class="nav-item">
+        <span>{{ item.icon }}</span> {{ item.label }}
+    </div>
+</nav>
