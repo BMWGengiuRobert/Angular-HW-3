@@ -1,0 +1,36 @@
+<div class='table-container'>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Survived</th>
+            <th>Class</th>
+            <th (click)="changeSortParam()">
+                Name ({{ sortParam }})
+                <span class="arrow"
+                    [ngClass]="{'asc': sortParam === 'ASC', 'desc': sortParam === 'DESC', 'none': sortParam === 'NONE'}">
+                </span>
+            </th>
+            <th>Sex</th>
+            <th>Age</th>
+            <th>SibSp</th>
+            <th>Parch</th>
+            <th>Ticket</th>
+            <th>Fare</th>
+            <th>Cabin</th>
+            <th>Embarked</th>
+        </tr>
+    </thead>
+    <tbody>
+        <app-row *ngFor="let passenger of dataOfPassengers" [dataOfPassenger]="passenger" (click)="redirectToPassengerDetails(passenger.passengerId)"></app-row>
+    </tbody>
+</div>
+
+<div class="pagination-controls">
+    <button (click)="goToFirstPage()">First</button>
+    <button (click)="goToPreviousPage()" [disabled]="paginationInfo.currentPage === 1">Previous</button>
+
+    <span>Page {{ paginationInfo.currentPage }} of {{ paginationInfo.totalPages }}</span>
+
+    <button (click)="goToNextPage()" [disabled]="paginationInfo.currentPage === paginationInfo.totalPages">Next</button>
+    <button (click)="goToLastPage()">Last</button>
+</div>
